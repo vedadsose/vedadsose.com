@@ -1,110 +1,190 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Vedad Šoše — CTO & Co‑founder, OriginalVoices AI</title>
-    <meta
-      name="description"
-      content="Vedad Šoše — CTO & Co‑founder of OriginalVoices AI. 15+ years building AI products with metrics, tracing, evals, and fast feedback loops."
-    />
-    <link rel="stylesheet" type="text/css" href="style.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vedad Šoše — CTO &amp; Co-founder, OriginalVoices</title>
+    <meta name="description" content="I’m Vedad Šoše, a software engineer from Sarajevo and CTO of OriginalVoices. I build tools for audience research, make games on the side, and play a lot of padel." />
+    <link rel="icon" href="assets/monogram.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="home.css" />
+    <script src="sunglasses.js" defer></script>
   </head>
-  <body>
-    <div class="Container">
-      <header class="Hero">
-        <div class="Hero-content">
-          <h1 class="Hero-title">Vedad Šoše</h1>
-          <div class="Hero-subtitle">
-            CTO & Co‑founder at
-            <a href="https://originalvoices.ai" target="_blank"
-              >OriginalVoices AI</a
-            >
-          </div>
-          <div class="Hero-meta">
-            Builder. Founder. Addicted to hard problems and good people.
-          </div>
-          <div class="Hero-actions">
-            <a class="Button Button--primary" href="mailto:vedadsose@gmail.com"
-              >Get in touch</a
-            >
-            <a class="Button" href="https://x.com/vedadsose" target="_blank"
-              >@vedadsose</a
-            >
-            <a
-              class="Button"
-              href="https://github.com/vedadsose"
-              target="_blank"
-              >GitHub</a
-            >
-            <!-- <a class="Button" href="blog.html">Blog</a> -->
+  <body id="top">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.3" />
+      </symbol>
+      <symbol id="star" viewBox="0 0 40 40">
+        <path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.5"/>
+      </symbol>
+    </svg>
+
+    <header class="masthead">
+      <a href="#top" aria-label="Vedad Šoše home"><img src="assets/monogram.svg" width="50" height="40" alt="" /></a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a class="contact" href="mailto:vedadsose@gmail.com">Say hello <svg class="arrow" aria-hidden="true"><use href="#arrow" /></svg></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="name">
+        <div class="intro">
+          <h1 id="name">Vedad<br />Šoše<span>.</span></h1>
+          <p class="role">CTO &amp; Co-founder at <a href="https://originalvoices.ai">OriginalVoices<svg class="arrow" aria-hidden="true"><use href="#arrow" /></svg></a></p>
+          <p class="tagline">I build products, teams, and occasionally things nobody asked for.</p>
+          <div class="socials">
+            <a href="https://github.com/vedadsose">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .5a12 12 0 0 0-3.8 23.38c.6.11.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.56 11.56 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.69.83.58A12 12 0 0 0 12 .5Z"/>
+              </svg>
+              GitHub <svg class="arrow" aria-hidden="true"><use href="#arrow" /></svg>
+            </a>
+            <a href="https://x.com/vedadsose">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.9 2h3.4l-7.5 8.6L23.6 22h-6.9l-5.4-7-6.1 7H1.8l7.9-9.1L1.3 2h7.1l4.9 6.4zm-1.2 18h1.9L7.4 3.9H5.3z"/>
+              </svg>
+              @vedadsose <svg class="arrow" aria-hidden="true"><use href="#arrow" /></svg>
+            </a>
           </div>
         </div>
-        <img
-          class="Hero-avatar"
-          src="https://avatars1.githubusercontent.com/u/1089932?s=460&v=4"
-          alt="Vedad Šoše"
-        />
-      </header>
 
-      <section>
-        <h2>About me</h2>
-        <p>
-          I’m a software engineer at heart who loves products and loves to
-          build. Right now my main focus is serving as CTO and Co-Founder of
-          OriginalVoices, where I’m leading the charge in scaling real-time
-          audience intelligence powered by Digital Twins.
-        </p>
-        <br />
-        <p>
-          Before OriginalVoices I worked with both fast-moving startups and
-          large companies, while always tinkering with personal projects on the
-          side. OriginalVoices came as the culmination of years of collaboration
-          with my co-founder, a vision we knew we had to bring to life.
-        </p>
-        <br />
-        <p>
-          I believe in a builder’s mindset. Leaders should stay close to the
-          product and the code. For me it’s about building strong teams,
-          designing scalable architecture, and fostering a culture where ideas
-          can quickly become reality.
-        </p>
-        <br />
-        <p>
-          Outside of work I’m passionate about sports: skiing, mountain biking,
-          and especially padel. I’m lucky to have a supportive wife who keeps me
-          grounded as we navigate this journey together.
-        </p>
-      </section>
-
-      <section>
-        <h2>Current focus</h2>
-        <p>
-          Executing the technical vision for OriginalVoices. My days are spent
-          architecting the platform, scaling our infrastructure, and designing
-          the APIs that power AI workflows with real-time audience data.
-        </p>
-      </section>
-
-      <section>
-        <h2>Past projects I worked on</h2>
-        <ul>
-          <li>YouGov - big market research company</li>
-          <li>90POE - next-generation maritime platform</li>
-          <li>Playmaker - YC-funded social platform for FPL players</li>
-          <li>UBDI - data-based research market research</li>
-          <li>Toptal - freelance platform for top developers</li>
-          <li>Mapplegame - fun city-guessing game</li>
-        </ul>
-      </section>
-
-      <footer class="Footer">
-        <div>
-          Say hi at <a href="mailto:vedadsose@gmail.com">vedadsose@gmail.com</a>
+        <div class="art">
+          <svg class="portrait" viewBox="0 0 460 460" role="img" aria-label="Portrait of Vedad Šoše">
+            <defs>
+              <clipPath id="portrait-frame">
+                <circle cx="230" cy="222" r="204" />
+              </clipPath>
+              <!-- These cutouts use the portrait's original 1254 × 1254 coordinates. -->
+              <clipPath id="face">
+                <path d="M0 416H417V363Q590 324 762 363V423H1254V1254H0Z" />
+              </clipPath>
+              <clipPath id="frames">
+                <path d="M433 403Q495 386 557 403Q594 416 627 403Q684 386 752 401L752 419Q745 420 743 443C737 487 732 500 684 501C628 502 625 487 605 442Q594 420 580 443C563 489 559 501 503 502C456 501 452 489 443 443Q439 421 433 421Z" />
+              </clipPath>
+              <linearGradient id="sky" x2=".15" y2="1">
+                <stop stop-color="#fafaff" stop-opacity=".94" />
+                <stop offset=".54" stop-color="#dedede" stop-opacity=".67" />
+                <stop offset="1" stop-color="#bcbcbc" stop-opacity=".26" />
+              </linearGradient>
+              <filter id="print">
+                <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch" />
+                <feColorMatrix type="saturate" values="0" />
+                <feComposite in2="SourceGraphic" operator="in" />
+              </filter>
+            </defs>
+            <circle cx="230" cy="222" r="204" fill="var(--accent)" />
+            <circle cx="230" cy="222" r="204" filter="url(#print)" opacity=".19" style="mix-blend-mode:multiply" />
+            <g clip-path="url(#portrait-frame)">
+              <svg x="1" y="-4" width="482" height="482" viewBox="0 0 1254 1254">
+                <image href="assets/crown.webp" x="360" y="120" width="460" height="318" />
+                <image href="assets/vedad-subtle.webp" width="1254" height="1254" clip-path="url(#face)" />
+                <g class="shades">
+                  <path id="arms" fill="none" stroke="#1e1d1f" stroke-width="13" stroke-linecap="round"
+                    d="M409 418L431 167M776 419L741 157" />
+                  <g id="glasses" transform="translate(586 162) rotate(-2) scale(1 .66) translate(-592 -412)">
+                    <g clip-path="url(#frames)">
+                      <image href="assets/sunglasses.webp" x="420" y="380" width="344" height="136" />
+                      <path id="reflection" fill="url(#sky)"
+                        d="M452 437C448 406 460 401 501 401C555 401 577 407 568 441C556 486 547 496 506 496C466 496 458 486 452 437ZM617 441C606 408 635 400 680 400C730 400 739 409 733 450C728 488 719 495 679 495C643 495 629 485 617 441Z" />
+                    </g>
+                  </g>
+                </g>
+              </svg>
+            </g>
+            <path transform="translate(18 0)" fill="currentColor" d="M300 66q9-31 21-53c5-8 16-1 11 6l-28 49q-6 5-4-2ZM322 78q24-28 48-44c9-6 15 6 7 11l-52 37q-7 2-3-4ZM342 94q25-13 53-16c9-1 10 11 1 11l-54 10q-6-1 0-5Z" />
+          </svg>
+          <a class="scroll" href="#about" aria-label="Scroll down to About">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <defs><path id="ring" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs>
+              <text text-anchor="middle">
+                <textPath href="#ring" startOffset="25%">SCROLL DOWN</textPath>
+                <textPath href="#ring" startOffset="75%">TO ABOUT</textPath>
+              </text>
+              <use href="#star" x="9" y="55" width="10" height="10" />
+              <use href="#star" x="101" y="55" width="10" height="10" />
+              <path d="M60 37v45M42 64l18 18 18-18" fill="none" stroke="currentColor" stroke-width="3.5" />
+            </svg>
+          </a>
         </div>
-        <div class="Footer-heart" aria-hidden="true">⚙️</div>
-      </footer>
-    </div>
+      </section>
+
+      <section id="about" class="chapter">
+        <h2><svg aria-hidden="true"><use href="#star" /></svg>About me</h2>
+        <div class="bio">
+          <p>I’m a software engineer from Sarajevo. I’ve built tools for journalists on deadline and fantasy football managers on an equally serious deadline.</p>
+          <p>I went from writing the code to leading the team, then figured out I like doing both.</p>
+          <p>Away from the keyboard, I’m usually on a mountain with skis or a bike, or trying to squeeze in one more game of padel. My wife keeps me grounded through it all.</p>
+        </div>
+      </section>
+
+      <section id="work" class="chapter">
+        <h2><svg aria-hidden="true"><use href="#star" /></svg>Building now</h2>
+        <div class="bio">
+          <h3><a href="https://originalvoices.ai">OriginalVoices <svg class="arrow" aria-hidden="true"><use href="#arrow" /></svg></a></h3>
+          <p>I co-founded OriginalVoices and lead product and engineering. We help teams test ideas with digital twins of real people, directly or through an AI assistant.</p>
+          <p>You describe the audience you want to hear from and ask a question. We find matching twins. Each one answers based on what a single person has shared in surveys and interviews.</p>
+          <p>One of the hardest parts is figuring out how well those answers reflect each person’s views. In a study with YouGov, we compared answers from 693 people with those of their twins. Participants rated about three in four of their twins’ open-ended answers as a good reflection of their views.</p>
+          <a class="study" href="https://commercial.yougov.com/rs/464-VHH-988/images/2026-11-Global-Digital-Twins-Report.pdf">Read the YouGov study (PDF) <svg class="arrow" aria-hidden="true"><use href="#arrow" /></svg></a>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <h2><svg aria-hidden="true"><use href="#star" /></svg>Previously</h2>
+        <dl>
+          <div>
+            <dt>YouGov</dt>
+            <dd>Managed the YouGov Chat engineering team and worked on getting ideas into production faster.</dd>
+          </div>
+          <div>
+            <dt>90POE</dt>
+            <dd>Worked on software for the people who manage fleets of ships.</dd>
+          </div>
+          <div>
+            <dt>Playmaker</dt>
+            <dd>Built the web and mobile apps for a YC-backed social network where Fantasy Premier League managers talked transfers and debated captain picks.</dd>
+          </div>
+          <div>
+            <dt>UBDI</dt>
+            <dd>Built a mobile app with a small team. Panel members could connect their data sources and sell their raw data.</dd>
+          </div>
+          <div>
+            <dt>Toptal</dt>
+            <dd>Built tools for clients and staff, then led the team behind Toptal’s public website.</dd>
+          </div>
+          <div>
+            <dt>Klix.ba</dt>
+            <dd>Helped build the news site and the editor journalists used to publish their stories.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="chapter">
+        <h2><svg aria-hidden="true"><use href="#star" /></svg>Built for fun</h2>
+        <dl>
+          <div>
+            <dt><a href="https://mapplegame.com/">Mapplegame <svg class="arrow" aria-hidden="true"><use href="#arrow" /></svg></a></dt>
+            <dd>Guess the capital of the day. Each guess tells you how far off you are. Try Sarajevo first.</dd>
+          </div>
+          <div>
+            <dt>BlockTrain</dt>
+            <dd>I built a workout app that timed each round and told you which exercise came next. You still had to do the push-ups.</dd>
+          </div>
+          <div>
+            <dt><a href="#top">The sunglasses <svg class="arrow up" aria-hidden="true"><use href="#arrow" /></svg></a></dt>
+            <dd>A perfectly reasonable use of a scroll event.</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="chapter">
+      <h2><svg aria-hidden="true"><use href="#star" /></svg>Say hello</h2>
+      <div>
+        <p>Building something interesting? Need a fourth for padel? I’m all ears.</p>
+        <a href="mailto:vedadsose@gmail.com">vedadsose@gmail.com <svg class="arrow" aria-hidden="true"><use href="#arrow" /></svg></a>
+      </div>
+    </footer>
   </body>
 </html>
